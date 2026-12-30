@@ -14,7 +14,7 @@
 
 ### Hakkımda
 - Portable, kurulumsuz ve gerçek iş gören masaüstü araçları geliştiriyorum.
-- Şu an **ExDownloader** (hepsi bir arada medya indirici & FFmpeg stüdyosu) üzerine çalışıyorum.
+- Projelerim: **ExDownloader** (medya indirici & FFmpeg stüdyosu) ve **ExBoost** (Rust ile donanıma özel sistem optimizasyonu).
 - Sıradaki büyük hedef: **ExEngine** — sıfırdan kendi oyun motorum.
 
 ---
@@ -24,6 +24,7 @@
 | Proje | Açıklama | Durum |
 | :--- | :--- | :---: |
 | [**ExDownloader**](https://github.com/ExperKiller5724/ExDownloader) | Instagram (foto/galeri/reels/PP/hikaye), TikTok, YouTube (4K/MP3/playlist/canlı) ve 1000+ site için tek EXE, %100 portable medya indirici & FFmpeg stüdyosu. | [![Release](https://img.shields.io/github/v/release/ExperKiller5724/ExDownloader?style=flat-square&color=3b82f6)](https://github.com/ExperKiller5724/ExDownloader/releases/latest) |
+| [**ExBoost**](https://github.com/ExperKiller5724/ExBoost) | Saf **Rust** (`eframe`/`egui`) ile geliştirilmiş, donanımı analiz edip benchmark verilerine göre optimize eden 4 MB'lık tek EXE Windows aracı. | [![Release](https://img.shields.io/github/v/release/ExperKiller5724/ExBoost?style=flat-square&color=10b981)](https://github.com/ExperKiller5724/ExBoost/releases/latest) |
 | **ExEngine** *(yakında)* | Kendi 2D/3D oyun motoru projem — sahne editörü, entity-component sistemi, renderer ve scripting. | `Planlama` |
 
 ---
@@ -31,6 +32,7 @@
 ### 🛠 Teknolojiler & Araçlar
 
 <p align="left">
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
   <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" />
