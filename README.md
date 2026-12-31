@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ Selam, ben ExperKiller5724
+# ⚡ Selam, ben Exper5724
 
 **Windows Araçları • Python Otomasyon • Oyun Motoru Geliştirme**
 
