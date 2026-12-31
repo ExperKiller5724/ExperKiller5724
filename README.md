@@ -14,7 +14,7 @@
 
 ### Hakkımda
 - Portable, kurulumsuz ve gerçek iş gören masaüstü araçları geliştiriyorum.
-- Projelerim: **ExDownloader** (medya indirici & FFmpeg stüdyosu), **ExBoost** (Rust ile donanıma özel sistem optimizasyonu), **ExPulse** (canlı port & süreç TUI) ve **ExSentry** (gizli crypto-miner tespit aracı).
+- Projelerim: **ExDownloader** (medya indirici & FFmpeg stüdyosu), **ExBoost** (Rust ile donanıma özel sistem optimizasyonu), **ExDrop** (QR kodlu yerel ağ dosya & pano paylaşımı), **ExPulse** (canlı port & süreç TUI) ve **ExSentry** (gizli crypto-miner tespit aracı).
 - Sıradaki büyük hedef: **ExEngine** — sıfırdan kendi oyun motorum.
 
 ---
@@ -25,6 +25,7 @@
 | :--- | :--- | :---: |
 | [**ExDownloader**](https://github.com/ExperKiller5724/ExDownloader) | Instagram (foto/galeri/reels/PP/hikaye), TikTok, YouTube (4K/MP3/playlist/canlı) ve 1000+ site için tek EXE, %100 portable medya indirici & FFmpeg stüdyosu. | [![Release](https://img.shields.io/github/v/release/ExperKiller5724/ExDownloader?style=flat-square&color=3b82f6)](https://github.com/ExperKiller5724/ExDownloader/releases/latest) |
 | [**ExBoost**](https://github.com/ExperKiller5724/ExBoost) | Saf **Rust** (`eframe`/`egui`) ile geliştirilmiş, donanımı analiz edip benchmark verilerine göre optimize eden 4 MB'lık tek EXE Windows aracı. | [![Release](https://img.shields.io/github/v/release/ExperKiller5724/ExBoost?style=flat-square&color=10b981)](https://github.com/ExperKiller5724/ExBoost/releases/latest) |
+| [**ExDrop**](https://github.com/ExperKiller5724/ExDrop) | Saf **Rust** ile geliştirilmiş 1 MB'lık tek EXE; terminalde **QR kod**, sıfır CDN'li mobil dark Web UI, streaming dosya yükleme/indirme ve çift yönlü **Wi-Fi pano paylaşımı**. | [![CI](https://img.shields.io/github/actions/workflow/status/ExperKiller5724/ExDrop/ci.yml?style=flat-square&label=CI&color=a855f7)](https://github.com/ExperKiller5724/ExDrop) |
 | [**ExSentry**](https://github.com/ExperKiller5724/ExSentry) | Saf **Rust** (`ratatui`) ile geliştirilmiş; gizli crypto-miner'ları, Stratum havuz bağlantılarını, sahte sistem süreçlerini ve başlangıç kalıcılığını tespit eden güvenlik TUI & CLI aracı. | [![CI](https://img.shields.io/github/actions/workflow/status/ExperKiller5724/ExSentry/ci.yml?style=flat-square&label=CI&color=ef4444)](https://github.com/ExperKiller5724/ExSentry) |
 | [**ExPulse**](https://github.com/ExperKiller5724/ExPulse) | Saf **Rust** (`ratatui`) ile geliştirilmiş; açık TCP/UDP portlarını, dev sunucularını (`Vite`, `Next`, `Postgres`, `Ollama`) ve süreç RAM nabzını canlı izleyen neon terminal dashboard'u. | [![CI](https://img.shields.io/github/actions/workflow/status/ExperKiller5724/ExPulse/ci.yml?style=flat-square&label=CI&color=06b6d4)](https://github.com/ExperKiller5724/ExPulse) |
 | **ExEngine** *(yakında)* | Kendi 2D/3D oyun motoru projem — sahne editörü, entity-component sistemi, renderer ve scripting. | `Planlama` |
